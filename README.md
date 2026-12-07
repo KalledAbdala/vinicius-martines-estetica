@@ -18,11 +18,11 @@ Prévia de uma vitrine online em React para Vinicius Martines, esteticista e esp
 - `src/hooks/useReveal.js`: animações de entrada; respeita preferência por movimento reduzido.
 - `src/styles/global.css`: paleta, layout responsivo e interações.
 - `src/utils/links.js`: valida links externos para aceitar apenas HTTPS.
-- `public/images/` e `public/videos/`: pasta para a logo, fotos e vídeos do cliente.
+- `public/images/` e `public/videos/`: fotos, vídeos e imagens do carrossel já adicionados ao projeto.
 
 ## Adicionar fotos e vídeos
 
-Coloque as fotos e a logo em `public/images/`, os vídeos em `public/videos/`, e atualize os caminhos e descrições acessíveis em `src/data/media.js` e `src/data/client.js`. O hero e a marca exibem placeholders até receber os arquivos.
+As fotos e vídeos atuais já estão registrados em `src/data/media.js` e aparecem na galeria. As nove imagens em `public/images/carrossel/` alimentam o carrossel de trabalhos. Para adicionar novas mídias, coloque os arquivos nas pastas correspondentes e atualize `src/data/media.js`. O retrato e a logo podem ser definidos em `src/data/client.js` quando esses arquivos forem fornecidos.
 
 ## Informações levantadas
 
