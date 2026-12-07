@@ -55,11 +55,11 @@ export default function GallerySection() {
 
   return (
     <section className="gallery-section section-wrap" id="galeria" aria-labelledby="gallery-title">
-      <SectionHeading titleId="gallery-title" eyebrow="Registros de cuidado" title="A pele, em cada detalhe." description="Fotos e vídeos do trabalho de Vinicius serão organizados aqui quando os arquivos forem adicionados ao projeto." />
-      <div className="gallery-subheading"><span>01</span><h3>Imagens e resultados</h3><p>Espaço reservado para as fotos do trabalho.</p></div>
-      <div className="gallery-grid">{galleryPhotos.length ? galleryPhotos.map((item, index) => <PhotoCard key={item.src} item={item} index={index} onOpen={() => setActivePhotoIndex(index)} />) : <p className="media-empty-state">Adicione as imagens em <code>public/images/</code> e registre os arquivos em <code>src/data/media.js</code>.</p>}</div>
-      <div className="gallery-subheading video-subheading"><span>02</span><h3>Vídeos</h3><p>Registros em vídeo serão exibidos com controles de reprodução.</p></div>
-      <div className="gallery-grid gallery-video-grid">{galleryVideos.length ? galleryVideos.map((item, index) => <VideoCard key={item.src} item={item} index={index} />) : <p className="media-empty-state">Adicione os vídeos em <code>public/videos/</code> e registre os arquivos em <code>src/data/media.js</code>.</p>}</div>
+      <SectionHeading titleId="gallery-title" eyebrow="Registros de cuidado" title="A pele, em cada detalhe." description="Uma seleção de imagens e vídeos compartilhados por Vinicius sobre cuidados com a pele." />
+      <div className="gallery-subheading"><span>01</span><h3>Imagens e resultados</h3><p>Registros do trabalho e dos cuidados com a pele.</p></div>
+      <div className="gallery-grid">{galleryPhotos.map((item, index) => <PhotoCard key={item.src} item={item} index={index} onOpen={() => setActivePhotoIndex(index)} />)}</div>
+      <div className="gallery-subheading video-subheading"><span>02</span><h3>Vídeos</h3><p>Assista aos registros diretamente na página.</p></div>
+      <div className="gallery-grid gallery-video-grid">{galleryVideos.map((item, index) => <VideoCard key={item.src} item={item} index={index} />)}</div>
       <dialog
         className="gallery-lightbox"
         ref={lightboxRef}
