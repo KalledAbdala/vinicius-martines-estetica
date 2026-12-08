@@ -3,7 +3,7 @@ import client from "../data/client.js";
 import { safeExternalUrl } from "../utils/links.js";
 import Brand from "./Brand.jsx";
 
-const navItems = [["Sobre", "#sobre"], ["Serviços", "#servicos"], ["Galeria", "#galeria"], ["Avaliações", "#avaliacoes"], ["Contato", "#contato"]];
+const navItems = [["Serviços", "#servicos"], ["Sobre", "#sobre"], ["Galeria", "#galeria"], ["Avaliações", "#avaliacoes"], ["Contato", "#contato"]];
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
