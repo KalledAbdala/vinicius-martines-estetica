@@ -1,8 +1,8 @@
 export const client = {
   name: "Vinicius Martines",
   brandLine: "ESTETICISTA · SOROCABA",
-  logo: "",
-  portrait: "",
+  logo: `${import.meta.env.BASE_URL}images/logo.png`,
+  portrait: `${import.meta.env.BASE_URL}images/Vinicius.jpg`,
   location: "Jardim Europa · Sorocaba · SP",
   instagram: "https://www.instagram.com/viniciusmartiness/",
   testimonialsUrl: "https://www.instagram.com/stories/highlights/18095766163095671/",
