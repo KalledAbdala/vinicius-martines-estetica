@@ -9,11 +9,11 @@ export default function TestimonialsSection() {
       <SectionHeading titleId="testimonials-title" eyebrow="Experiências compartilhadas" title="Palavras de quem já viveu o cuidado." description="Relatos compartilhados publicamente nos destaques do Instagram de Vinicius." />
       <div className="testimonial-grid">
         {testimonials.map(({ quote, author, source }) => (
-          <article className="testimonial-card" data-reveal key={author + source}>
+          <article className="testimonial-card" data-reveal key={quote}>
             <span className="quote-mark" aria-hidden="true">“</span>
             <p>{quote}</p>
             <footer className="testimonial-attribution">
-              <strong>{author}</strong>
+              {author && <strong>{author}</strong>}
               <span>{source}</span>
             </footer>
             <span className="testimonial-stars" aria-hidden="true">✳</span>

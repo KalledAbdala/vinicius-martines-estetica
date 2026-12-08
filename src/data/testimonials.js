@@ -21,12 +21,10 @@ const testimonials = [
   },
   {
     quote: "Disse que ficou muito satisfeita com o resultado e destacou o atendimento simpático e atencioso.",
-    author: "Cliente (nome não exibido)",
     source: "Destaque Depoimentos",
   },
   {
     quote: "Relatou ter gostado muito do atendimento e do resultado, e agradeceu pelo cuidado recebido.",
-    author: "Cliente (nome não exibido)",
     source: "Destaque Depoimentos",
   },
 ];
