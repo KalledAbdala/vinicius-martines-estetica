@@ -43,3 +43,7 @@ Não foram incluídos preços nem depoimentos transcritos: os valores não estav
 - [Linktree Vinicius Martines](https://linktr.ee/ViniciusMartines)
 - [Destaque “Depoimentos”](https://www.instagram.com/stories/highlights/18095766163095671/)
 - [Destaque “Limpeza”](https://www.instagram.com/stories/highlights/17877754213925634/)
+
+## Publicação
+
+O site é publicado no GitHub Pages por meio do workflow `.github/workflows/deploy-pages.yml` a cada atualização da branch `main`.
